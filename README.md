@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 38,985 · **Forks**: 6,077 · **Open issues**: 8,465 · **Contributors**: 298
+- **Stars**: 39,062 · **Forks**: 6,084 · **Open issues**: 8,465 · **Contributors**: 298
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4238 · **Open PRs**: 41 · **Closed issues**: 8403 · **Open issues**: 62 · **Commits**: 6526
+- **Releases**: 292 · **Merged PRs**: 4238 · **Open PRs**: 42 · **Closed issues**: 8403 · **Open issues**: 62 · **Commits**: 6526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 5 | 58 | 21 | 17 | 14 | 91 |
-| last60d | 2026-09-29 | 7 | 162 | 30 | 33 | 22 | 350 |
-| 90d | 2026-08-30 | 8 | 222 | 38 | 49 | 26 | 484 |
-| last180d | 2026-06-01 | 13 | 408 | 40 | 103 | 28 | 759 |
-| 360d | 2025-12-03 | 20 | 555 | 41 | 232 | 43 | 971 |
-| last720d | 2024-12-08 | 52 | 1030 | 41 | 664 | 51 | 1567 |
+| 30d | 2026-10-30 | 5 | 58 | 21 | 17 | 13 | 69 |
+| last60d | 2026-09-30 | 7 | 160 | 31 | 33 | 22 | 308 |
+| 90d | 2026-08-31 | 8 | 221 | 39 | 49 | 26 | 461 |
+| last180d | 2026-06-02 | 13 | 408 | 41 | 102 | 28 | 754 |
+| 360d | 2025-12-04 | 20 | 554 | 42 | 230 | 43 | 959 |
+| last720d | 2024-12-09 | 52 | 1029 | 42 | 662 | 51 | 1567 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:36:26Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:07Z._
