@@ -14,25 +14,25 @@ x install compose
 
 ## Code insight
 
-Total: **84,440** lines of code across **895** files in the top 5 languages.
+Total: **84,796** lines of code across **897** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 75,515 | 19,356 | 11,241 | 460 |
-| Yaml | 8,216 | 140 | 216 | 389 |
+| Go | 75,864 | 19,419 | 11,278 | 461 |
+| Yaml | 8,223 | 141 | 216 | 390 |
 | Dockerfile | 383 | 227 | 166 | 44 |
 | Hcl | 154 | 30 | 27 | 1 |
 | Makefile | 120 | 24 | 42 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.9 / 10**
+Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **SAST** (3/10) — SAST tool is not run on all commits -- score normalized to 3
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.8.1` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 39,100 · **Forks**: 6,075 · **Open issues**: 8,465 · **Contributors**: 298
+- **Stars**: 39,166 · **Forks**: 6,089 · **Open issues**: 8,466 · **Contributors**: 299
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4238 · **Open PRs**: 44 · **Closed issues**: 8403 · **Open issues**: 62 · **Commits**: 6526
+- **Releases**: 292 · **Merged PRs**: 4246 · **Open PRs**: 42 · **Closed issues**: 8405 · **Open issues**: 61 · **Commits**: 6536
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 58 | 22 | 16 | 12 | 69 |
-| last60d | 2026-10-01 | 7 | 155 | 33 | 33 | 22 | 308 |
-| 90d | 2026-09-01 | 8 | 219 | 41 | 47 | 26 | 461 |
-| last180d | 2026-06-03 | 13 | 407 | 43 | 102 | 28 | 754 |
-| 360d | 2025-12-05 | 20 | 552 | 44 | 230 | 43 | 959 |
-| last720d | 2024-12-10 | 52 | 1026 | 44 | 659 | 51 | 1566 |
+| 30d | 2026-11-01 | 5 | 66 | 20 | 18 | 9 | 78 |
+| last60d | 2026-10-02 | 7 | 162 | 31 | 35 | 21 | 318 |
+| 90d | 2026-09-02 | 8 | 220 | 39 | 47 | 24 | 471 |
+| last180d | 2026-06-04 | 13 | 415 | 41 | 104 | 27 | 764 |
+| 360d | 2025-12-06 | 20 | 560 | 42 | 231 | 42 | 969 |
+| last720d | 2024-12-11 | 52 | 1033 | 42 | 660 | 50 | 1574 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:17:13Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:35Z._
