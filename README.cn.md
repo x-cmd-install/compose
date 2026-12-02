@@ -32,7 +32,7 @@ x install compose
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (3/10) — SAST tool is not run on all commits -- score normalized to 3
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install compose
 ## 发布
 
 - **最新版本**: `v5.8.1` (2026-11-27)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 56 个
 
 ## 流行度
 
-- **Star**: 39,166 · **Fork**: 6,089 · **开放 issue**: 8,466 · **贡献者**: 299
+- **Star**: 39,221 · **Fork**: 6,094 · **开放 issue**: 8,468 · **贡献者**: 299
 
 ## 累计统计
 
-- **发布数**: 292 · **已合并 PR**: 4246 · **开放 PR**: 42 · **已关闭 issue**: 8405 · **开放 issue**: 61 · **提交数**: 6536
+- **发布数**: 292 · **已合并 PR**: 4247 · **开放 PR**: 41 · **已关闭 issue**: 8405 · **开放 issue**: 63 · **提交数**: 6537
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 66 | 20 | 18 | 9 | 78 |
-| last60d | 2026-10-02 | 7 | 162 | 31 | 35 | 21 | 318 |
-| 90d | 2026-09-02 | 8 | 220 | 39 | 47 | 24 | 471 |
-| last180d | 2026-06-04 | 13 | 415 | 41 | 104 | 27 | 764 |
-| 360d | 2025-12-06 | 20 | 560 | 42 | 231 | 42 | 969 |
-| last720d | 2024-12-11 | 52 | 1033 | 42 | 660 | 50 | 1574 |
+| 30d | 2026-11-02 | 5 | 67 | 23 | 18 | 11 | 79 |
+| last60d | 2026-10-03 | 6 | 163 | 34 | 34 | 23 | 319 |
+| 90d | 2026-09-03 | 8 | 217 | 39 | 47 | 26 | 472 |
+| last180d | 2026-06-05 | 13 | 416 | 40 | 104 | 29 | 765 |
+| 360d | 2025-12-07 | 20 | 561 | 41 | 230 | 44 | 970 |
+| last720d | 2024-12-12 | 52 | 1032 | 41 | 660 | 52 | 1573 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:49:36Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:36:51Z._

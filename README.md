@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **SAST** (3/10) — SAST tool is not run on all commits -- score normalized to 3
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.8.1` (2026-11-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 39,166 · **Forks**: 6,089 · **Open issues**: 8,466 · **Contributors**: 299
+- **Stars**: 39,221 · **Forks**: 6,094 · **Open issues**: 8,468 · **Contributors**: 299
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4246 · **Open PRs**: 42 · **Closed issues**: 8405 · **Open issues**: 61 · **Commits**: 6536
+- **Releases**: 292 · **Merged PRs**: 4247 · **Open PRs**: 41 · **Closed issues**: 8405 · **Open issues**: 63 · **Commits**: 6537
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 66 | 20 | 18 | 9 | 78 |
-| last60d | 2026-10-02 | 7 | 162 | 31 | 35 | 21 | 318 |
-| 90d | 2026-09-02 | 8 | 220 | 39 | 47 | 24 | 471 |
-| last180d | 2026-06-04 | 13 | 415 | 41 | 104 | 27 | 764 |
-| 360d | 2025-12-06 | 20 | 560 | 42 | 231 | 42 | 969 |
-| last720d | 2024-12-11 | 52 | 1033 | 42 | 660 | 50 | 1574 |
+| 30d | 2026-11-02 | 5 | 67 | 23 | 18 | 11 | 79 |
+| last60d | 2026-10-03 | 6 | 163 | 34 | 34 | 23 | 319 |
+| 90d | 2026-09-03 | 8 | 217 | 39 | 47 | 26 | 472 |
+| last180d | 2026-06-05 | 13 | 416 | 40 | 104 | 29 | 765 |
+| 360d | 2025-12-07 | 20 | 561 | 41 | 230 | 44 | 970 |
+| last720d | 2024-12-12 | 52 | 1032 | 41 | 660 | 52 | 1573 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:35Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:36:50Z._
