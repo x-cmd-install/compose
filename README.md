@@ -14,12 +14,12 @@ x install compose
 
 ## Code insight
 
-Total: **84,987** lines of code across **898** files in the top 5 languages.
+Total: **85,396** lines of code across **902** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 76,040 | 19,440 | 11,300 | 461 |
-| Yaml | 8,238 | 141 | 216 | 391 |
+| Go | 76,425 | 19,486 | 11,356 | 462 |
+| Yaml | 8,262 | 141 | 218 | 394 |
 | Dockerfile | 383 | 227 | 166 | 44 |
 | Hcl | 154 | 30 | 27 | 1 |
 | Makefile | 120 | 24 | 42 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.8.1` (2026-11-27)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 39,227 · **Forks**: 6,078 · **Open issues**: 8,468 · **Contributors**: 300
+- **Stars**: 39,250 · **Forks**: 6,078 · **Open issues**: 8,471 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4251 · **Open PRs**: 42 · **Closed issues**: 8410 · **Open issues**: 58 · **Commits**: 6541
+- **Releases**: 292 · **Merged PRs**: 4254 · **Open PRs**: 38 · **Closed issues**: 8410 · **Open issues**: 61 · **Commits**: 6546
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 63 | 19 | 19 | 4 | 83 |
-| last60d | 2026-10-05 | 6 | 167 | 34 | 37 | 19 | 323 |
-| 90d | 2026-09-05 | 7 | 219 | 40 | 50 | 22 | 476 |
-| last180d | 2026-06-07 | 13 | 418 | 41 | 106 | 25 | 769 |
-| 360d | 2025-12-09 | 20 | 561 | 42 | 230 | 40 | 974 |
-| last720d | 2024-12-14 | 51 | 1035 | 42 | 660 | 48 | 1570 |
+| 30d | 2026-11-05 | 4 | 60 | 17 | 16 | 7 | 88 |
+| last60d | 2026-10-06 | 6 | 167 | 30 | 34 | 22 | 328 |
+| 90d | 2026-09-06 | 7 | 221 | 36 | 50 | 25 | 481 |
+| last180d | 2026-06-08 | 13 | 418 | 37 | 104 | 28 | 774 |
+| 360d | 2025-12-10 | 20 | 560 | 38 | 229 | 43 | 979 |
+| last720d | 2024-12-15 | 51 | 1038 | 38 | 659 | 51 | 1575 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:51:57Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:39:53Z._
