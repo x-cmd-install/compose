@@ -26,13 +26,13 @@ Total: **87,878** lines of code across **936** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.1 / 10**
+Overall score: **7.9 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.8.1` (2026-11-27)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 39,247 · **Forks**: 6,011 · **Open issues**: 8,472 · **Contributors**: 300
+- **Stars**: 39,255 · **Forks**: 6,013 · **Open issues**: 8,472 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4275 · **Open PRs**: 31 · **Closed issues**: 8418 · **Open issues**: 54 · **Commits**: 6571
+- **Releases**: 292 · **Merged PRs**: 4278 · **Open PRs**: 32 · **Closed issues**: 8418 · **Open issues**: 54 · **Commits**: 6574
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 72 | 13 | 14 | 4 | 87 |
-| last60d | 2026-10-11 | 6 | 163 | 26 | 37 | 18 | 270 |
-| 90d | 2026-09-11 | 7 | 228 | 31 | 52 | 21 | 479 |
-| last180d | 2026-06-13 | 13 | 431 | 31 | 106 | 25 | 783 |
-| 360d | 2025-12-15 | 20 | 573 | 31 | 230 | 36 | 988 |
-| last720d | 2024-12-20 | 50 | 1049 | 31 | 652 | 44 | 1591 |
+| 30d | 2026-11-11 | 4 | 72 | 14 | 14 | 4 | 90 |
+| last60d | 2026-10-12 | 6 | 163 | 27 | 37 | 17 | 273 |
+| 90d | 2026-09-12 | 7 | 231 | 32 | 52 | 21 | 482 |
+| last180d | 2026-06-14 | 13 | 434 | 32 | 106 | 25 | 786 |
+| 360d | 2025-12-16 | 20 | 575 | 32 | 228 | 36 | 991 |
+| last720d | 2024-12-21 | 50 | 1052 | 32 | 650 | 44 | 1594 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:00:28Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:17:05Z._
