@@ -31,8 +31,8 @@ Overall score: **8.2 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: githubv4.Query: Resource not accessible by integrati…
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 39,272 · **Forks**: 6,011 · **Open issues**: 8,476 · **Contributors**: 300
+- **Stars**: 39,295 · **Forks**: 6,010 · **Open issues**: 8,476 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4293 · **Open PRs**: 24 · **Closed issues**: 8424 · **Open issues**: 52 · **Commits**: 6599
+- **Releases**: 292 · **Merged PRs**: 4293 · **Open PRs**: 27 · **Closed issues**: 8424 · **Open issues**: 52 · **Commits**: 6599
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 69 | 8 | 13 | 5 | 74 |
-| last60d | 2026-10-17 | 6 | 155 | 19 | 39 | 14 | 266 |
-| 90d | 2026-09-17 | 7 | 233 | 24 | 53 | 19 | 475 |
-| last180d | 2026-06-19 | 13 | 442 | 24 | 109 | 24 | 805 |
-| 360d | 2025-12-21 | 19 | 585 | 24 | 230 | 34 | 1011 |
-| last720d | 2024-12-26 | 50 | 1066 | 24 | 654 | 42 | 1619 |
+| 30d | 2026-11-17 | 3 | 63 | 10 | 11 | 5 | 74 |
+| last60d | 2026-10-18 | 6 | 155 | 22 | 39 | 14 | 266 |
+| 90d | 2026-09-18 | 7 | 232 | 27 | 53 | 19 | 475 |
+| last180d | 2026-06-20 | 13 | 442 | 27 | 109 | 24 | 805 |
+| 360d | 2025-12-22 | 19 | 585 | 27 | 230 | 34 | 1011 |
+| last720d | 2024-12-27 | 50 | 1066 | 27 | 654 | 42 | 1619 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:29:01Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:55:40Z._

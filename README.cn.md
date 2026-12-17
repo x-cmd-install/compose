@@ -31,8 +31,8 @@ x install compose
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: githubv4.Query: Resource not accessible by integrati…
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install compose
 
 ## 流行度
 
-- **Star**: 39,272 · **Fork**: 6,011 · **开放 issue**: 8,476 · **贡献者**: 300
+- **Star**: 39,295 · **Fork**: 6,010 · **开放 issue**: 8,476 · **贡献者**: 300
 
 ## 累计统计
 
-- **发布数**: 292 · **已合并 PR**: 4293 · **开放 PR**: 24 · **已关闭 issue**: 8424 · **开放 issue**: 52 · **提交数**: 6599
+- **发布数**: 292 · **已合并 PR**: 4293 · **开放 PR**: 27 · **已关闭 issue**: 8424 · **开放 issue**: 52 · **提交数**: 6599
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 69 | 8 | 13 | 5 | 74 |
-| last60d | 2026-10-17 | 6 | 155 | 19 | 39 | 14 | 266 |
-| 90d | 2026-09-17 | 7 | 233 | 24 | 53 | 19 | 475 |
-| last180d | 2026-06-19 | 13 | 442 | 24 | 109 | 24 | 805 |
-| 360d | 2025-12-21 | 19 | 585 | 24 | 230 | 34 | 1011 |
-| last720d | 2024-12-26 | 50 | 1066 | 24 | 654 | 42 | 1619 |
+| 30d | 2026-11-17 | 3 | 63 | 10 | 11 | 5 | 74 |
+| last60d | 2026-10-18 | 6 | 155 | 22 | 39 | 14 | 266 |
+| 90d | 2026-09-18 | 7 | 232 | 27 | 53 | 19 | 475 |
+| last180d | 2026-06-20 | 13 | 442 | 27 | 109 | 24 | 805 |
+| 360d | 2025-12-22 | 19 | 585 | 27 | 230 | 34 | 1011 |
+| last720d | 2024-12-27 | 50 | 1066 | 27 | 654 | 42 | 1619 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T15:29:02Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T09:55:41Z._
