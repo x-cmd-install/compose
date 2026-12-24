@@ -32,7 +32,7 @@ x install compose
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install compose
 
 ## 流行度
 
-- **Star**: 39,466 · **Fork**: 5,962 · **开放 issue**: 8,483 · **贡献者**: 300
+- **Star**: 39,396 · **Fork**: 5,946 · **开放 issue**: 8,483 · **贡献者**: 300
 
 ## 累计统计
 
-- **发布数**: 292 · **已合并 PR**: 4298 · **开放 PR**: 33 · **已关闭 issue**: 8426 · **开放 issue**: 57 · **提交数**: 6610
+- **发布数**: 292 · **已合并 PR**: 4298 · **开放 PR**: 34 · **已关闭 issue**: 8426 · **开放 issue**: 57 · **提交数**: 6610
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 60 | 18 | 11 | 10 | 65 |
-| last60d | 2026-10-24 | 5 | 146 | 27 | 35 | 17 | 221 |
-| 90d | 2026-09-24 | 7 | 227 | 32 | 51 | 24 | 440 |
-| last180d | 2026-06-26 | 12 | 435 | 33 | 104 | 30 | 799 |
-| 360d | 2025-12-28 | 19 | 587 | 33 | 229 | 39 | 1019 |
-| last720d | 2025-01-02 | 50 | 1071 | 33 | 650 | 47 | 1630 |
+| 30d | 2026-11-24 | 1 | 56 | 19 | 10 | 10 | 65 |
+| last60d | 2026-10-25 | 5 | 146 | 28 | 34 | 17 | 221 |
+| 90d | 2026-09-25 | 7 | 224 | 33 | 50 | 24 | 440 |
+| last180d | 2026-06-27 | 12 | 435 | 34 | 104 | 30 | 799 |
+| 360d | 2025-12-29 | 19 | 586 | 34 | 227 | 39 | 1019 |
+| last720d | 2025-01-03 | 50 | 1070 | 34 | 648 | 47 | 1630 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:46:03Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:12:33Z._
