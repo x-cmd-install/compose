@@ -26,13 +26,13 @@ Total: **91,759** lines of code across **950** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.2 / 10**
+Overall score: **7.9 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: githubv4.Query: Resource not accessible by integrati…
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 39,675 · **Forks**: 5,947 · **Open issues**: 8,489 · **Contributors**: 300
+- **Stars**: 39,730 · **Forks**: 5,946 · **Open issues**: 8,489 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 4298 · **Open PRs**: 38 · **Closed issues**: 8428 · **Open issues**: 61 · **Commits**: 6610
+- **Releases**: 292 · **Merged PRs**: 4298 · **Open PRs**: 39 · **Closed issues**: 8428 · **Open issues**: 61 · **Commits**: 6610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 40 | 24 | 8 | 13 | 43 |
-| last60d | 2026-11-01 | 5 | 114 | 31 | 30 | 18 | 159 |
-| 90d | 2026-10-02 | 7 | 213 | 38 | 49 | 28 | 414 |
-| last180d | 2026-07-04 | 11 | 425 | 38 | 100 | 34 | 780 |
-| 360d | 2026-01-05 | 19 | 582 | 38 | 221 | 43 | 1009 |
-| last720d | 2025-01-10 | 49 | 1063 | 38 | 637 | 51 | 1619 |
+| 30d | 2026-12-02 | 0 | 36 | 25 | 6 | 13 | 43 |
+| last60d | 2026-11-02 | 5 | 114 | 32 | 30 | 18 | 159 |
+| 90d | 2026-10-03 | 6 | 213 | 39 | 48 | 28 | 414 |
+| last180d | 2026-07-05 | 11 | 425 | 39 | 100 | 34 | 780 |
+| 360d | 2026-01-06 | 19 | 582 | 39 | 221 | 43 | 1009 |
+| last720d | 2025-01-11 | 49 | 1063 | 39 | 636 | 51 | 1618 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for compose lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:40:07Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:05:43Z._

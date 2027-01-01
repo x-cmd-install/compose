@@ -26,13 +26,13 @@ x install compose
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.2 / 10**
+总评分: **7.9 / 10**
 
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (4/10) — 6 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: githubv4.Query: Resource not accessible by integrati…
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install compose
 
 ## 流行度
 
-- **Star**: 39,675 · **Fork**: 5,947 · **开放 issue**: 8,489 · **贡献者**: 300
+- **Star**: 39,730 · **Fork**: 5,946 · **开放 issue**: 8,489 · **贡献者**: 300
 
 ## 累计统计
 
-- **发布数**: 292 · **已合并 PR**: 4298 · **开放 PR**: 38 · **已关闭 issue**: 8428 · **开放 issue**: 61 · **提交数**: 6610
+- **发布数**: 292 · **已合并 PR**: 4298 · **开放 PR**: 39 · **已关闭 issue**: 8428 · **开放 issue**: 61 · **提交数**: 6610
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 40 | 24 | 8 | 13 | 43 |
-| last60d | 2026-11-01 | 5 | 114 | 31 | 30 | 18 | 159 |
-| 90d | 2026-10-02 | 7 | 213 | 38 | 49 | 28 | 414 |
-| last180d | 2026-07-04 | 11 | 425 | 38 | 100 | 34 | 780 |
-| 360d | 2026-01-05 | 19 | 582 | 38 | 221 | 43 | 1009 |
-| last720d | 2025-01-10 | 49 | 1063 | 38 | 637 | 51 | 1619 |
+| 30d | 2026-12-02 | 0 | 36 | 25 | 6 | 13 | 43 |
+| last60d | 2026-11-02 | 5 | 114 | 32 | 30 | 18 | 159 |
+| 90d | 2026-10-03 | 6 | 213 | 39 | 48 | 28 | 414 |
+| last180d | 2026-07-05 | 11 | 425 | 39 | 100 | 34 | 780 |
+| 360d | 2026-01-06 | 19 | 582 | 39 | 221 | 43 | 1009 |
+| last720d | 2025-01-11 | 49 | 1063 | 39 | 636 | 51 | 1618 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ compose 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:40:09Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:05:44Z._
